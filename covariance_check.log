@@ -1,0 +1,5 @@
+PASS 28 direct vs flow pairs, worst discrepancy 8.58394411107355e-09
+PASS spin, flags, zero correlations. Leakage / cap 0.2664773 local change 0.063947054 records 8
+PASS global loss in five time regimes
+PASS localized SDP with all signed constraints, 12 cases, minimum ratio 0.9896
+PASS 180 signed sum bounds, largest ratio 2.33308
